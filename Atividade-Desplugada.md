@@ -1,0 +1,1 @@
+Atividades desplugadas no ensino de ciência da computação.
