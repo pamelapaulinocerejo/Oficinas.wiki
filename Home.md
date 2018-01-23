@@ -1,5 +1,5 @@
 # Oficinas
 
-Atividades Desplugadas
+[Atividades Desplugadas] (https://github.com/pamelapaulinocerejo/Oficinas/wiki/Atividade-Desplugada)
 
 Python
