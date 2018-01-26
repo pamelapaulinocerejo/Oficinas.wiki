@@ -1,4 +1,4 @@
-Fase #04 - Primeiros Comandos em Python  
+[Fase #04 - Primeiros Comandos em Python](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2304---Primeiros-Comandos-em-Python)  
 Ex001 - Deixando tudo pronto
 Ex002 - Resposta ao Usuário
 
