@@ -3,7 +3,7 @@
 [Ex002 - Resposta ao Usuário](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex002---Resposta-ao-Usu%C3%A1rio)
 
 [Fase #06 - Tipos Primitivos e Saída de Dados](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2306---Tipos-Primitivos-e-Sa%C3%ADda-de-Dados)  
-Ex003 – Somando números  
+[Ex003 – Somando números](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex003-%E2%80%93-Somando-n%C3%BAmeros)   
 Ex004 – Analisando Variáveis
 
 Fase #07 – Operadores Aritméticos  
