@@ -37,7 +37,7 @@ Ex021 – Tocando um MP3
 
 Fase #10 – Estrutura Condicional (Parte 1)  
 [Ex028 – Jogo da Adivinhação](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex028-%E2%80%93-Jogo-da-Adivinha%C3%A7%C3%A3o)   
-Ex029 – Radar Eletrônico  
+[Ex029 – Radar Eletrônico](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex029-%E2%80%93-Radar-Eletr%C3%B4nico)  
 Ex030 – Par ou Ímpar  
 Ex031 – Custo da Viagem  
 Ex032 – Ano Bissexto  
