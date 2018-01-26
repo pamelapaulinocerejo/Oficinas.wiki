@@ -19,7 +19,7 @@
 [Ex014 – Conversor de Temperaturas](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex014-%E2%80%93-Conversor-de-Temperaturas)    
 [Ex015 – Aluguel de Carros](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex015-%E2%80%93-Aluguel-de-Carros)  
 
-Fase #08 – Utilizando Módulos  
+[Fase #08 – Utilizando Módulos](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2308-%E2%80%93-Utilizando-M%C3%B3dulos)    
 Ex016 – Quebrando um Número  
 Ex017 – Catetos e Hipotenusa  
 Ex018 – Seno, Cosseno e Tangente  
