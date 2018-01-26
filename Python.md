@@ -43,7 +43,7 @@ Fase #10 – Estrutura Condicional (Parte 1)
 [Ex032 – Ano Bissexto](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex032-%E2%80%93-Ano-Bissexto)  
 [Ex033 – Maior e menor valores](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex033-%E2%80%93-Maior-e-menor-valores)  
 [Ex034 – Aumentos múltiplos](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex034-%E2%80%93-Aumentos-m%C3%BAltiplos)  
-Ex035 – Analisando Triângulo  
+[Ex035 – Analisando Triângulo](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex035-%E2%80%93-Analisando-Tri%C3%A2ngulo)  
 
 Fase #11 – Cores no Terminal  
 
