@@ -38,17 +38,17 @@ Ex:
  
 ### DESAFIOS  
 
-**(1)** Crie um script Python que leia o nome de uma pessoa e mostre uma mensagem de boas-vindas de acordo com o valor digitado.  
+**(1) Crie um script Python que leia o nome de uma pessoa e mostre uma mensagem de boas-vindas de acordo com o valor digitado.**  
 Ex: Qual é o seu nome?  
 Olá, Fulano ! Prazer em te conhecer !
  
-**(2)** Crie um script Python que leia o dia, o mês e o ano de uma pessoa e mostre uma mensagem com a data formatada.  
+**(2) Crie um script Python que leia o dia, o mês e o ano de uma pessoa e mostre uma mensagem com a data formatada.**  
 Ex: Dia =  
     Mes=  
     Ano=  
 Você nasceu no dia xx de xxx de xxxx. Correto?  
 
-**(3)** Crie um script Python que leia dois números e tente mostrar a soma entre eles.  
+**(3) Crie um script Python que leia dois números e tente mostrar a soma entre eles.**  
 Ex: Primeiro número  
     Segundo número  
     A soma é X  
