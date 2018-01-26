@@ -162,7 +162,7 @@ Ex:
 ``#['Curso', 'Python']``  
 
 **A string é dividida dessa forma:**  
-  0            1  
+ [0]      [1]    
 Curso    Python  
 01234    012345  
 
