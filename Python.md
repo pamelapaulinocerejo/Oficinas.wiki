@@ -33,7 +33,7 @@ Ex021 – Tocando um MP3
 [Ex024 – Primeiras letras de um texto](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex024-%E2%80%93-Primeiras-letras-de-um-texto)  
 [Ex025 – Procurando String](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex025-%E2%80%93-Procurando-String)  
 [Ex026 – Primeira e última ocorrência](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex026-%E2%80%93-Primeira-e-%C3%BAltima-ocorr%C3%AAncia)  
-Ex027 – Primeiro e último nome  
+[Ex027 – Primeiro e último nome](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex027-%E2%80%93-Primeiro-e-%C3%BAltimo-nome)  
 
 Fase #10 – Estrutura Condicional (Parte 1)  
 Ex028 – Jogo da Adivinhação   
