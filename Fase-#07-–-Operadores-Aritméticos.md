@@ -14,18 +14,18 @@
 ### ORDEM DE PRECEDÊNCIA
 
 **1º - ()**  
-**2º - ** **  
-**3º - *, /, //, %**  
+**2º - ( ** )**  
+**3º - (*), /, //, %**  
 **4º - +, -**  
 
 ### FORMATAÇÃO EM MÁSCARAS
 
 ``n=input('Qual o seu nome? ')``    
-``print('Prazer em te conhecer, {:20}!'.format(n)) #Conteúdo da variável (n) ocupará 20 espaços``  
-``print('Prazer em te conhecer, {:>20}!'.format(n)) #Conteúdo da variável alinhado à direita``  
-``print('Prazer em te conhecer, {:<20}!'.format(n)) #Conteúdo da variável alinhado à esquerda``  
-``print('Prazer em te conhecer, {:^20}!'.format(n)) #Conteúdo da variável centralizado``  
-``print('Prazer em te conhecer, {:=^20}!'.format(n)) #Conteúdo da variável centralizado e simbolo preencherá espaços vazios``  
+``print('Prazer em te conhecer, {:20}!'.format(n))``  - Conteúdo da variável (n) ocupará 20 espaços  
+``print('Prazer em te conhecer, {:>20}!'.format(n))`` - Conteúdo da variável alinhado à direita  
+``print('Prazer em te conhecer, {:<20}!'.format(n))`` - Conteúdo da variável alinhado à esquerda  
+``print('Prazer em te conhecer, {:^20}!'.format(n))`` - Conteúdo da variável centralizado  
+``print('Prazer em te conhecer, {:=^20}!'.format(n))``- Conteúdo da variável centralizado e simbolo preencherá espaços vazios  
 
 
 *  Máscara formatada para receber 3 caracteres do tipo real após a vírgula.
