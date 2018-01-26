@@ -8,7 +8,7 @@
 
 [Fase #07 – Operadores Aritméticos](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2307-%E2%80%93-Operadores-Aritm%C3%A9ticos)  
 [Ex005 – Antecessor e Sucessor](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex005-%E2%80%93-Antecessor-e-Sucessor)    
-Ex006 – Dobro, Triplo, Raiz Quadrada  
+[Ex006 – Dobro, Triplo, Raiz Quadrada](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex006-%E2%80%93-Dobro,-Triplo,-Raiz-Quadrada)    
 Ex007 – Média Aritmética  
 Ex008 – Conversor de Medidas  
 Ex009 – Tabuada  
