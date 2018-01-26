@@ -27,12 +27,13 @@ Ex: from math import ceil, floor - Importa as funções ceil e floor da bibliote
 ``print('A raiz de {} é igual a {}'.format(num,ceil(raiz)))`` # A função math.ceil arredondou para cima o valor de raiz  
 ``print('A raiz de {} é igual a {}'.format(num,floor(raiz)))`` # A função math.ceil arredondou para baixo o valor de raiz  
 
+Ex:  
 **import emoji**  
 ``print(emoji.emojize("Olá Mundo :earth_americas:", use_aliases=True))`` #Utilizando a função do módulo  
 
 ### PESQUISA POR BIBLIOTECAS
-* Internet
-[Site Python] (https://www.python.org/) > Docs > Library References
+* Internet  
+[Site Python](https://www.python.org/) > Docs > Library References
 
 
 ### COMANDO DE PESQUISA POR FUNÇÕES DE UMA BIBLIOTECA:
