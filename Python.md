@@ -28,7 +28,7 @@
 Ex021 – Tocando um MP3  
 
 [Fase #09 – Manipulando Strings](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2309-%E2%80%93-Manipulando-Strings)    
-Ex022 – Analisando um Texto  
+[Ex022 – Analisando um Texto](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex022-%E2%80%93-Analisando-um-Texto)    
 Ex023 – Separando dígitos de um número  
 Ex024 – Primeiras letras de um texto  
 Ex025 – Procurando String  
