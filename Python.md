@@ -2,7 +2,7 @@
 [Ex001 - Deixando tudo pronto](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex001---Deixando-tudo-pronto)  
 [Ex002 - Resposta ao Usuário](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex002---Resposta-ao-Usu%C3%A1rio)
 
-Fase #06 - Tipos Primitivos e Saída de Dados  
+[Fase #06 - Tipos Primitivos e Saída de Dados](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2306---Tipos-Primitivos-e-Sa%C3%ADda-de-Dados)
 Ex003 – Somando números  
 Ex004 – Analisando Variáveis
 
