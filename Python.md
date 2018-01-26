@@ -27,7 +27,7 @@
 [Ex020 – Sorteando uma ordem](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex020-%E2%80%93-Sorteando-uma-ordem)    
 Ex021 – Tocando um MP3  
 
-Fase #09 – Manipulando Strings  
+[Fase #09 – Manipulando Strings](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2309-%E2%80%93-Manipulando-Strings)    
 Ex022 – Analisando um Texto  
 Ex023 – Separando dígitos de um número  
 Ex024 – Primeiras letras de um texto  
