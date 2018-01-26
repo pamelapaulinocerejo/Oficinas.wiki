@@ -12,7 +12,7 @@
 [Ex007 – Média Aritmética](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex007-%E2%80%93-M%C3%A9dia-Aritm%C3%A9tica)    
 [Ex008 – Conversor de Medidas](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex008-%E2%80%93-Conversor-de-Medidas)    
 [Ex009 – Tabuada](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex009-%E2%80%93-Tabuada)    
-Ex010 – Conversor de Moedas  
+[Ex010 – Conversor de Moedas](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex010-%E2%80%93-Conversor-de-Moedas)    
 Ex011 – Pintando Parede  
 Ex012 – Calculando Descontos  
 Ex013 – Reajuste Salarial  
