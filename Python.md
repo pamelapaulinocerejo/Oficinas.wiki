@@ -6,7 +6,7 @@
 [Ex003 – Somando números](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex003-%E2%80%93-Somando-n%C3%BAmeros)   
 [Ex004 – Analisando Variáveis](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex004-%E2%80%93-Analisando-Vari%C3%A1veis)
 
-Fase #07 – Operadores Aritméticos  
+[Fase #07 – Operadores Aritméticos](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2307-%E2%80%93-Operadores-Aritm%C3%A9ticos)  
 Ex005 – Antecessor e Sucessor  
 Ex006 – Dobro, Triplo, Raiz Quadrada  
 Ex007 – Média Aritmética  
