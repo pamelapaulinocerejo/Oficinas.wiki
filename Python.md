@@ -1,5 +1,5 @@
 Curso de Python.
-`n1=int(input('Digite o primeiro número:'))
+``n1=int(input('Digite o primeiro número:'))
 n2=int(input('Digite o segundo número:'))
 n3=int(input('Digite o terceiro número:'))
 
@@ -13,4 +13,4 @@ if n3>n1 and n2:
     maior=n3
 
 print('O maior número digitado foi {}'.format(maior))
-`
+``
