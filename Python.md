@@ -4,7 +4,7 @@
 
 [Fase #06 - Tipos Primitivos e Saída de Dados](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2306---Tipos-Primitivos-e-Sa%C3%ADda-de-Dados)  
 [Ex003 – Somando números](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex003-%E2%80%93-Somando-n%C3%BAmeros)   
-Ex004 – Analisando Variáveis
+[Ex004 – Analisando Variáveis](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex004-%E2%80%93-Analisando-Vari%C3%A1veis)
 
 Fase #07 – Operadores Aritméticos  
 Ex005 – Antecessor e Sucessor  
