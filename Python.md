@@ -14,7 +14,7 @@
 [Ex009 – Tabuada](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex009-%E2%80%93-Tabuada)    
 [Ex010 – Conversor de Moedas](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex010-%E2%80%93-Conversor-de-Moedas)    
 [Ex011 – Pintando Parede](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex011-%E2%80%93-Pintando-Parede)  
-Ex012 – Calculando Descontos  
+[Ex012 – Calculando Descontos](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex012-%E2%80%93-Calculando-Descontos)    
 Ex013 – Reajuste Salarial  
 Ex014 – Conversor de Temperaturas  
 Ex015 – Aluguel de Carros  
