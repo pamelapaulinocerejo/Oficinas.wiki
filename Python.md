@@ -1,6 +1,6 @@
 [Fase #04 - Primeiros Comandos em Python](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2304---Primeiros-Comandos-em-Python)  
 [Ex001 - Deixando tudo pronto](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex001---Deixando-tudo-pronto)  
-Ex002 - Resposta ao Usuário
+[Ex002 - Resposta ao Usuário](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex002---Resposta-ao-Usu%C3%A1rio)
 
 Fase #06 - Tipos Primitivos e Saída de Dados  
 Ex003 – Somando números  
