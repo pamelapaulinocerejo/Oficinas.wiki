@@ -1,12 +1,12 @@
 ### TRABALHANDO COM MÓDULOS
 Módulos são funcionalidades adicionais armazenadas em bibliotecas que podem ser importadas.
 
-**Import**
+**Import**  
 Comando import é usado para importar bibliotecas.
 
 Ex: **import math** - Importa todos os arqs da biblioteca math
 
-**From Import**
+**From Import**  
 Comando utilizado para importar arquivo especifico de determinada biblioteca.
 
 Ex: from math import ceil, floor - Importa as funções ceil e floor da biblioteca math
@@ -27,15 +27,15 @@ Ex: from math import ceil, floor - Importa as funções ceil e floor da bibliote
 ``print('A raiz de {} é igual a {}'.format(num,ceil(raiz)))`` # A função math.ceil arredondou para cima o valor de raiz  
 ``print('A raiz de {} é igual a {}'.format(num,floor(raiz)))`` # A função math.ceil arredondou para baixo o valor de raiz  
 
-**import emoji**
-`# `print(emoji.emojize("Olá Mundo :earth_americas:", use_aliases=True))`` #Utilizando a função do módulo  
+**import emoji**  
+``print(emoji.emojize("Olá Mundo :earth_americas:", use_aliases=True))`` #Utilizando a função do módulo  
 
-##3 PESQUISA POR BIBLIOTECAS
+### PESQUISA POR BIBLIOTECAS
 * Internet
 [Site Python] (https://www.python.org/) > Docs > Library References
 
 
-##3 COMANDO DE PESQUISA POR FUNÇÕES DE UMA BIBLIOTECA:
+### COMANDO DE PESQUISA POR FUNÇÕES DE UMA BIBLIOTECA:
 Ctrl + espaço
 
 ### DESAFIOS
