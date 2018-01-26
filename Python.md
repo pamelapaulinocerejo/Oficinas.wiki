@@ -39,7 +39,7 @@ Fase #10 – Estrutura Condicional (Parte 1)
 [Ex028 – Jogo da Adivinhação](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex028-%E2%80%93-Jogo-da-Adivinha%C3%A7%C3%A3o)   
 [Ex029 – Radar Eletrônico](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex029-%E2%80%93-Radar-Eletr%C3%B4nico)  
 [Ex030 – Par ou Ímpar](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex030-%E2%80%93-Par-ou-%C3%8Dmpar)  
-Ex031 – Custo da Viagem  
+[Ex031 – Custo da Viagem](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex031-%E2%80%93-Custo-da-Viagem)  
 Ex032 – Ano Bissexto  
 Ex033 – Maior e menor valores  
 Ex034 – Aumentos múltiplos  
