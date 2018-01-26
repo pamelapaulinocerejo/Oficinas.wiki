@@ -32,11 +32,12 @@ Ex:
 ``print(emoji.emojize("Olá Mundo :earth_americas:", use_aliases=True))`` #Utilizando a função do módulo  
 
 ### PESQUISA POR BIBLIOTECAS
-* Internet  
+* Internet:  
 [Site Python](https://www.python.org/) > Docs > Library References
 
 
 ### COMANDO DE PESQUISA POR FUNÇÕES DE UMA BIBLIOTECA:
+* Comando:  
 Ctrl + espaço
 
 ### DESAFIOS
