@@ -1,16 +1,51 @@
 Curso de Python.
-``n1=int(input('Digite o primeiro número:'))
-n2=int(input('Digite o segundo número:'))
-n3=int(input('Digite o terceiro número:'))
 
-maior=0
-menor=0
-if n1>n2 and n3:
-    maior=n1
-if n2>n1 and n3:
-    maior=n2
-if n3>n1 and n2:
-    maior=n3
+Fase #04 - Primeiros Comandos em Python
+Ex001 - Deixando tudo pronto
+Ex002 - Resposta ao Usuário
 
-print('O maior número digitado foi {}'.format(maior))
-``
+Fase #06 - Tipos Primitivos e Saída de Dados
+Ex003 – Somando números
+Ex004 – Analisando Variáveis
+
+Fase #07 – Operadores Aritméticos
+Ex005 – Antecessor e Sucessor
+Ex006 – Dobro, Triplo, Raiz Quadrada
+Ex007 – Média Aritmética
+Ex008 – Conversor de Medidas
+Ex009 – Tabuada
+Ex010 – Conversor de Moedas
+Ex011 – Pintando Parede
+Ex012 – Calculando Descontos
+Ex013 – Reajuste Salarial
+Ex014 – Conversor de Temperaturas
+Ex015 – Aluguel de Carros
+
+Fase #08 – Utilizando Módulos
+Ex016 – Quebrando um Número
+Ex017 – Catetos e Hipotenusa
+Ex018 – Seno, Cosseno e Tangente
+Ex019 – Sorteando um item da Lista
+Ex020 – Sorteando uma ordem
+Ex021 – Tocando um MP3
+
+Fase #09 – Manipulando Strings
+Ex022 – Analisando um Texto
+Ex023 – Separando dígitos de um número
+Ex024 – Primeiras letras de um texto
+Ex025 – Procurando String
+Ex026 – Primeira e última ocorrência
+Ex027 – Primeiro e último nome
+
+Fase #10 – Estrutura Condicional (Parte 1)
+Ex028 – Jogo da Adivinhação 
+Ex029 – Radar Eletrônico
+Ex030 – Par ou Ímpar
+Ex031 – Custo da Viagem
+Ex032 – Ano Bissexto
+Ex033 – Maior e menor valores
+Ex034 – Aumentos múltiplos
+Ex035 – Analisando Triângulo
+
+Fase #11 – Cores no Terminal
+
