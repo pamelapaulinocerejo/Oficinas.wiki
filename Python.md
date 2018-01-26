@@ -22,7 +22,7 @@
 [Fase #08 – Utilizando Módulos](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2308-%E2%80%93-Utilizando-M%C3%B3dulos)    
 [Ex016 – Quebrando um Número](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex016-%E2%80%93-Quebrando-um-N%C3%BAmero)    
 [Ex017 – Catetos e Hipotenusa](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex017-%E2%80%93-Catetos-e-Hipotenusa)    
-Ex018 – Seno, Cosseno e Tangente  
+[Ex018 – Seno, Cosseno e Tangente](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex018-%E2%80%93-Seno,-Cosseno-e-Tangente)    
 Ex019 – Sorteando um item da Lista  
 Ex020 – Sorteando uma ordem  
 Ex021 – Tocando um MP3  
