@@ -35,7 +35,7 @@ Ex021 – Tocando um MP3
 [Ex026 – Primeira e última ocorrência](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex026-%E2%80%93-Primeira-e-%C3%BAltima-ocorr%C3%AAncia)  
 [Ex027 – Primeiro e último nome](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex027-%E2%80%93-Primeiro-e-%C3%BAltimo-nome)  
 
-Fase #10 – Estrutura Condicional (Parte 1)  
+[Fase #10 – Estrutura Condicional (Parte 1)](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2310-%E2%80%93-Estrutura-Condicional-(Parte-1))  
 [Ex028 – Jogo da Adivinhação](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex028-%E2%80%93-Jogo-da-Adivinha%C3%A7%C3%A3o)   
 [Ex029 – Radar Eletrônico](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex029-%E2%80%93-Radar-Eletr%C3%B4nico)  
 [Ex030 – Par ou Ímpar](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex030-%E2%80%93-Par-ou-%C3%8Dmpar)  
