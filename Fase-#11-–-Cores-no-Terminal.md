@@ -2,7 +2,8 @@
 
 **\033[m**  
 
-**\033[** _estilo_: _texto_: _fundo_ **m**
+**\033[** _estilo_; _texto_; _fundo_ **m**
+
 
 _estilo_:  
 
@@ -32,5 +33,6 @@ _fundo_:
 **45 - Magenta**  
 **46 - Ciano**  
 **47 - Cinza**  
+
 
 
