@@ -1,5 +1,3 @@
-Atividades desplugadas para o ensino de ciência da computação.
-
 * Dados: A Matéria-prima—Representando a informação:
   - Contando os Pontos—Números Binários
   - Colorindo com Números—Representação de Imagens
