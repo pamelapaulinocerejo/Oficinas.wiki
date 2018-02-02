@@ -1,3 +1,5 @@
+O objetivo deste curso é abordar os principais conceitos da ciência da computação de forma lúdica e prática, dispensando o uso de softwares e hardwares durante seu processo.
+
 * Dados: A Matéria-prima—Representando a informação:
   - Contando os Pontos—Números Binários
   - Colorindo com Números—Representação de Imagens
