@@ -47,5 +47,5 @@ Ex021 – Tocando um MP3
 
 [Fase #11 – Cores no Terminal](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2311-%E2%80%93-Cores-no-Terminal)    
 
-Fase #12 - Condições Aninhadas
+[Fase #12 - Condições Aninhadas](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2312---Condi%C3%A7%C3%B5es-Aninhadas)   
 
