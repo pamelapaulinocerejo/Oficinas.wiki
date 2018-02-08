@@ -36,7 +36,7 @@ Ex:
  - Até 9 anos: Mirim
  - Até 14 anos: Infantil
  - Até 19 anos: Junior
- - Até 20 anos: Sênior 
+ - Até 25 anos: Sênior 
  - Acima: Master
 
 **(42) Refaça o desafio 35 dos triângulos, acrescentando o recurso de mostrar que tipo de triângulo será formado:**
