@@ -52,3 +52,4 @@ Ex021 – Tocando um MP3
 [Ex037 - Conversor de Bases Numéricas](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex037---Conversor-de-Base-Num%C3%A9rica)  
 [Ex038 - Comparando números](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex038---Comparando-N%C3%BAmeros)  
 [Ex039 - Alistamento Militar](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex039---Alistamento-Militar)  
+[Ex040 - Média]()
