@@ -1,6 +1,9 @@
 ### CONDIÇÕES ANINHADAS   
 
-* São pontos de decisão no código.   
+* Condições são pontos de decisão no código.   
+* Condições simples fazem uso do comando **if (se)**.
+* Condições compostas utilizam o **else (senão)**.
+* Condições aninhadas possuem o comando **elif (senão se )**.
 
 Ex: 
 
