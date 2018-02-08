@@ -8,7 +8,7 @@ Calcule o valor da prestação mensal sabendo que ela não pode exceder 30% do s
 ``parcelas = vcasa/(financiamento*12)``  
 ``print("Para pagar uma casa de R$ {} em {} anos a prestação será de R$ {:.2f}".format(vcasa, financiamento, parcelas))``  
 ``psalario= salario*30/100``  
-``if (parcelas<=psalario):``  
+``if parcelas<=psalario:``  
     ``print("Empréstimo pode ser CONCEDIDO!")``  
 ``else:``  
     ``print("Empréstimo NÃO pode ser concedido!")``  
