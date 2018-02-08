@@ -53,4 +53,5 @@ Ex021 – Tocando um MP3
 [Ex038 - Comparando números](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex038---Comparando-N%C3%BAmeros)  
 [Ex039 - Alistamento Militar](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex039---Alistamento-Militar)  
 [Ex040 - Média](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex040---M%C3%A9dia)  
-[Ex041 - Classificando Atletas](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex041---Classificando-Atletas)
+[Ex041 - Classificando Atletas](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex041---Classificando-Atletas)  
+[Ex042 - Analisando Triângulos](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex042---Analisando-Tri%C3%A2ngulos)  
