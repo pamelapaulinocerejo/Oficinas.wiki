@@ -62,3 +62,4 @@ Ex021 – Tocando um MP3
 [Fase #13 - Estrutura de Repetição For](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2313---Estrutura-de-Repeti%C3%A7%C3%A3o-For)  
 [Ex046 - Contagem Regressiva](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex046---Contagem-Regressiva)    
 [Ex047 - Contagem de Pares](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex047---Contagem-de-Pares)  
+[Ex048 - Soma Ímpares e Múltiplos de Três](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex048---Soma-%C3%8Dmpares-M%C3%BAltiplos-de-Tr%C3%AAs)  
