@@ -56,4 +56,6 @@ Ex021 – Tocando um MP3
 [Ex041 - Classificando Atletas](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex041---Classificando-Atletas)  
 [Ex042 - Analisando Triângulos](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex042---Analisando-Tri%C3%A2ngulos)  
 [Ex043 - Índice de Massa Corporal](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex043---%C3%8Dndice-de-Massa-Corporal)  
-[Ex044 - Gerenciador de Pagamento](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex044---Gerenciador-de-Pagamento)  
+[Ex044 - Gerenciador de Pagamento](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex044---Gerenciador-de-Pagamento)
+[Ex045 - ]()  
+[Ex046 - Contagem Regressiva](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex046---Contagem-Regressiva)    
