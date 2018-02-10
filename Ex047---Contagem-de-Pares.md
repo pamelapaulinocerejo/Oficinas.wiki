@@ -7,6 +7,6 @@
 
 ou:
 
-``for c in range (2,51,2):``  # Esta solução exige menos repetições do laço
+``for c in range (2,51,2):``  # Esta solução exige menos repetições do laço  
     ``print(c)``  
 ``print('Acabou!')``  
