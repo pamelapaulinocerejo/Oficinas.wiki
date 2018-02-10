@@ -7,3 +7,13 @@
         ``impar+=1``  
         ``mult=mult+c``  
 ``print('A soma entre todos os {} números ímpares e múltiplos de três é igual a {}'.format(impar, mult))``  
+
+ou:
+
+``impar=0``  
+``mult=0``  
+``for c in range(1,501,2):``  
+    ``if c % 3 == 0:``  
+        ``impar += 1``  
+        ``mult=mult+c``  
+``print('A soma entre todos os {} números ímpares e múltiplos de três é igual a {}'.format(impar, mult))``  
