@@ -58,5 +58,6 @@ Ex021 – Tocando um MP3
 [Ex043 - Índice de Massa Corporal](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex043---%C3%8Dndice-de-Massa-Corporal)  
 [Ex044 - Gerenciador de Pagamento](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex044---Gerenciador-de-Pagamento)
 [Ex045 - GAME: Pedra, Papel, Tesoura](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex045---GAME:-Pedra,-Papel,-Tesoura)  
+
 [Fase #13 - Estrutura de Repetição For](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2313---Estrutura-de-Repeti%C3%A7%C3%A3o-For)  
 [Ex046 - Contagem Regressiva](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex046---Contagem-Regressiva)    
