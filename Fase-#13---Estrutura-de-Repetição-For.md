@@ -5,7 +5,7 @@ Ex:
 **for** c in **range**(intervalo)(X,Y,iteração)
    bloco
 
-DESAFIOS
+**DESAFIOS:**
 
 (46) Faça um programa que mostre na tela uma contagem regressiva para o estouro de fogos de artifício, contando de 10 a 0 com 1s de pausa entre eles.
 
