@@ -7,6 +7,6 @@
 ``t1=int(input('Primeiro Termo: '))``  
 ``razao=int(input('Razão: '))``  
 ``fim=10``  
-``for c in range(t1,fim*razao,+razao):``  
+``for c in range(t1,fim*razao,razao):``  
     ``print(c,'→', end=' ')``  
 ``print('Acabou!')``  
