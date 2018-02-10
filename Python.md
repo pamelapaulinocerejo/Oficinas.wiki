@@ -65,3 +65,5 @@ Ex021 – Tocando um MP3
 [Ex048 - Soma Ímpares e Múltiplos de Três](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex048---Soma-%C3%8Dmpares-M%C3%BAltiplos-de-Tr%C3%AAs)  
 [Ex049 - Tabuada v.2](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex049---Tabuada-v.2)  
 [Ex050 - Soma dos Pares](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex050---Soma-dos-Pares)  
+[Ex051 - Progressão Aritmética](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex051---Progress%C3%A3o-Aritm%C3%A9tica)  
+[Ex052 - Números Primos]()  
