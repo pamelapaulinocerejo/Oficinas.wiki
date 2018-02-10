@@ -63,3 +63,5 @@ Ex021 – Tocando um MP3
 [Ex046 - Contagem Regressiva](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex046---Contagem-Regressiva)    
 [Ex047 - Contagem de Pares](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex047---Contagem-de-Pares)  
 [Ex048 - Soma Ímpares e Múltiplos de Três](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex048---Soma-%C3%8Dmpares-M%C3%BAltiplos-de-Tr%C3%AAs)  
+[Ex049 - Tabuada v.2](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex049---Tabuada-v.2)  
+[Ex050 - Soma dos Pares]()  
