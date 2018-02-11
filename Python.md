@@ -66,4 +66,4 @@ Ex021 – Tocando um MP3
 [Ex049 - Tabuada v.2](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex049---Tabuada-v.2)  
 [Ex050 - Soma dos Pares](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex050---Soma-dos-Pares)  
 [Ex051 - Progressão Aritmética](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex051---Progress%C3%A3o-Aritm%C3%A9tica)  
-[Ex052 - Números Primos]()  
+[Ex052 - Números Primos](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex052---N%C3%BAmeros-Primos)  
