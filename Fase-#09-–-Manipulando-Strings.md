@@ -11,7 +11,7 @@
 **Fatiamento de um único caractere:**  
 
 ``variável= 'String'``      #A variável é declarada como uma string.  
-                            #A string do exemplo ocupa 5 espaços na memória (0-5)   
+                            #A string do exemplo ocupa 6 espaços na memória (0-5)   
 
 A string está posicionada dessa forma:  
 
