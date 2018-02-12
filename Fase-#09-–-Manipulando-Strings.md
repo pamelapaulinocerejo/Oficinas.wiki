@@ -106,7 +106,7 @@ Ex:
 ``print(frase.upper())``  
 ``#CURSO PYTHON``  
 
-``**Transformando em Minúscula:**  
+* **Transformando em Minúscula:**  
 
 ``frase='Curso Python'``  
 ``print(frase.lower())``  
