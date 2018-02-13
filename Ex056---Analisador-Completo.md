@@ -22,7 +22,7 @@
         ``velho = idade``  
         ``nomevelho = nome``  
     ``if sexo in "Ff" and idade<20:``  
-        ``m20=m20 +1``  
+        ``m20+=1``  
 ``print('A média de idade do grupo é de {} anos'.format(media))``  
 ``print('O homem mais velho tem {} anos e se chama {}'.format(velho, nomevelho))``  
 ``print('Ao todo são {} mulheres com menos de 20 anos'.format(m20))``  
