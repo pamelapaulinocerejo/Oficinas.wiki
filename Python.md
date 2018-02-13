@@ -70,3 +70,4 @@ Ex021 – Tocando um MP3
 [Ex053 - Detector de Palíndromo](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex053---Detector-de-Pal%C3%ADndromo)  
 [Ex054 - Grupo da Maioridade](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex054---Grupo-da-Maioridade)  
 [Ex055 - Maior e Menor da Sequência](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex055---Maior-e-Menor-da-Sequ%C3%AAncia)  
+[Ex056 - Analisador Completo](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex056---Analisador-Completo)  
