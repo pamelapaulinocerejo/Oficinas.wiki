@@ -73,3 +73,4 @@ Ex021 – Tocando um MP3
 [Ex056 - Analisador Completo](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex056---Analisador-Completo)  
 
 [Fase #14 - Laços de Repetição While](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2314---La%C3%A7os-de-Repeti%C3%A7%C3%A3o-While)  
+[Ex057 - Validação de Dados](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex053---Valida%C3%A7%C3%A3o-de-Dados)  
