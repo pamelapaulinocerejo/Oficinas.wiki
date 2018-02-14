@@ -71,3 +71,5 @@ Ex021 – Tocando um MP3
 [Ex054 - Grupo da Maioridade](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex054---Grupo-da-Maioridade)  
 [Ex055 - Maior e Menor da Sequência](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex055---Maior-e-Menor-da-Sequ%C3%AAncia)  
 [Ex056 - Analisador Completo](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex056---Analisador-Completo)  
+
+[Fase #14 - Laços de Repetição While](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Fase-%2314---La%C3%A7os-de-Repeti%C3%A7%C3%A3o-While)  
