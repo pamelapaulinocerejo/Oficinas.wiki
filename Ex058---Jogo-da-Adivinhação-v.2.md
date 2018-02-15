@@ -22,6 +22,7 @@
     ``print('Parabéns! Você me venceu de primeira!')``  
 
 ou: 
+
 ``from random import randint``  
 ``maquina= randint(0, 10)``  
 
