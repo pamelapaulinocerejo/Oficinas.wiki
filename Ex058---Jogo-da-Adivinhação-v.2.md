@@ -20,3 +20,23 @@
     ``print('Parabéns! Após {} jogadas você me venceu.'.format(erros))``  
 ``else:``  
     ``print('Parabéns! Você me venceu de primeira!')``  
+
+ou: 
+
+``print('''Sou seu computador...``  
+``Acabei de pensar em um número entre 0 e 10.``  
+``Será que você consegue adivinhar qual foi? ''')``  
+``jogador= int(input('Qual é seu palpite? '))``  
+``erros=1``  
+``while jogador != maquina:``  
+    ``erros+=1``  
+    ``if maquina>jogador:``  
+        ``print('Mais... Tente adivinhar novamente...')``  
+        ``jogador = int(input('Em que número eu pensei? '))``  
+    ``else:``  
+        ``print('Menos... Tente adivinhar novamente...')``  
+        ``jogador = int(input('Em que número eu pensei? '))``  
+``if erros>1:``  
+    ``print('Parabéns! Após {} jogadas você me venceu.'.format(erros))``  
+``else:``  
+    ``print('Parabéns! Você me venceu de primeira!')``  
