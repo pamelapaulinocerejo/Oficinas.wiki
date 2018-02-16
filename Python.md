@@ -76,3 +76,4 @@ Ex021 – Tocando um MP3
 [Ex057 - Validação de Dados](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex053---Valida%C3%A7%C3%A3o-de-Dados)  
 [Ex058 - Jogo da Adivinhação v.2](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex058---Jogo-da-Adivinha%C3%A7%C3%A3o-v.2)  
 [Ex059 - Criando um Menu de Opções](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex059---Criando-um-Menu-de-Op%C3%A7%C3%B5es)  
+[Ex060 - Calculando o Fatorial](https://github.com/pamelapaulinocerejo/Oficinas/wiki/Ex060---C%C3%A1lculo-do-Fatorial)  
